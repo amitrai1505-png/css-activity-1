@@ -1,0 +1,26 @@
+/* global css */
+*{ 
+    font-size:30px;
+    font-weight: 500;
+}
+/* External CSS */
+H3{
+    COLOR:BLUE;
+}
+/* element sector */
+h4{
+    color:chocolate
+}
+/* class selector */
+.myclass{
+    
+color:blue;
+}
+/* id selector */
+#myid{
+    color:rgb(121, 232, 9);
+}
+/* group selector */
+h5,p{
+    color:cyan;
+}
